@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الفئات - Marketplace</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo">M</div>
+                    <h1 class="site-title">Marketplace</h1>
+                </div>
+                <nav class="nav-desktop">
+                    <a href="index.html" class="nav-link">الرئيسية</a>
+                    <a href="projects.html" class="nav-link">المشاريع</a>
+                    <a href="categories.html" class="nav-link active">الفئات</a>
+                    <a href="developers.html" class="nav-link">المطورين</a>
+                    <a href="login.html" class="nav-link">تسجيل الدخول</a>
+                    <a href="register.html" class="btn-primary">إنشاء حساب</a>
+                </nav>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="القائمة">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="page-header">
+                <h1 class="page-title">تصفح الفئات</h1>
+                <p class="page-subtitle">اكتشف المشاريع حسب الفئة التي تهمك</p>
+            </div>
+
+            <div class="search-center">
+                <input type="text" class="search-input" placeholder="البحث في الفئات...">
+            </div>
+
+            <div class="categories-grid large" id="categoriesGrid"></div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo">M</div>
+                        <span>Marketplace</span>
+                    </div>
+                    <p class="footer-text">منصة رائدة لبيع وشراء المشاريع الجاهزة</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Marketplace. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/categories.js"></script>
+</body>
+</html>

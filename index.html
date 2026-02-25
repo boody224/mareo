@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace - سوق المشاريع الجاهزة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo">M</div>
+                    <h1 class="site-title">Marketplace</h1>
+                </div>
+                <nav class="nav-desktop">
+                    <a href="index.html" class="nav-link active">الرئيسية</a>
+                    <a href="projects.html" class="nav-link">المشاريع</a>
+                    <a href="categories.html" class="nav-link">الفئات</a>
+                    <a href="developers.html" class="nav-link">المطورين</a>
+                    <a href="sell.html" class="nav-link">بيع مشروعك</a>
+                    <a href="login.html" class="nav-link">تسجيل الدخول</a>
+                    <a href="register.html" class="btn-primary">إنشاء حساب</a>
+                </nav>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="القائمة">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+            <!-- Mobile Menu -->
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="index.html" class="mobile-link">الرئيسية</a>
+                <a href="projects.html" class="mobile-link">المشاريع</a>
+                <a href="categories.html" class="mobile-link">الفئات</a>
+                <a href="developers.html" class="mobile-link">المطورين</a>
+                <a href="sell.html" class="mobile-link">بيع مشروعك</a>
+                <a href="login.html" class="mobile-link">تسجيل الدخول</a>
+                <a href="register.html" class="mobile-link btn-primary">إنشاء حساب</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="main-content">
+        <div class="container">
+            <div class="hero-section">
+                <div class="badge">🚀 أكثر من 1000+ مشروع جاهز</div>
+                <h1 class="hero-title">
+                    سوق المشاريع
+                    <span class="gradient-text">الجاهزة</span>
+                </h1>
+                <p class="hero-subtitle">
+                    اكتشف واشتري مشاريع جاهزة عالية الجودة من مطورين محترفين، أو بع مشاريعك الخاصة واربح المال
+                </p>
+                <div class="hero-buttons">
+                    <a href="projects.html" class="btn-primary btn-large">تصفح المشاريع</a>
+                    <a href="sell.html" class="btn-secondary">
+                        <span>بيع مشروعك</span>
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Stats -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">1000+</div>
+                        <div class="stat-label">مشروع جاهز</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">مطور</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">50K+</div>
+                        <div class="stat-label">عملية شراء</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">4.9★</div>
+                        <div class="stat-label">تقييم المنصة</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Projects -->
+            <section class="section">
+                <div class="section-header">
+                    <div>
+                        <h2 class="section-title">المشاريع المميزة</h2>
+                        <p class="section-subtitle">أفضل المشاريع المختارة بعناية من فريقنا</p>
+                    </div>
+                    <a href="projects.html" class="view-all">
+                        عرض الكل
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="projects-grid" id="featuredProjects">
+                    <!-- Projects will be loaded by JS -->
+                </div>
+            </section>
+
+            <!-- Categories Section -->
+            <section class="section">
+                <h2 class="section-title center">تصفح حسب الفئة</h2>
+                <div class="categories-grid" id="categoriesGrid">
+                    <!-- Categories will be loaded by JS -->
+                </div>
+            </section>
+
+            <!-- CTA Section -->
+            <section class="cta-section">
+                <h2 class="cta-title">هل لديك مشروع رائع؟</h2>
+                <p class="cta-subtitle">انضم إلى آلاف المطورين واربح من مشاريعك</p>
+                <div class="cta-buttons">
+                    <a href="sell.html" class="btn-white">ابدأ البيع الآن</a>
+                    <a href="#" class="btn-outline" onclick="alert('تعلم المزيد عن كيفية بيع مشاريعك'); return false;">تعلم المزيد</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo">M</div>
+                        <span>Marketplace</span>
+                    </div>
+                    <p class="footer-text">منصة رائدة لبيع وشراء المشاريع الجاهزة</p>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="projects.html">المشاريع</a></li>
+                        <li><a href="categories.html">الفئات</a></li>
+                        <li><a href="developers.html">المطورين</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">الدعم</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">مركز المساعدة</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                        <li><a href="#">الشروط والأحكام</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">تابعنا</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">📷</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Marketplace. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
